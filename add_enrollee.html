@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Добавить абитуриента</title>
+    <link rel="stylesheet" href="add_enrollee.css">
+</head>
+<body>
+    <div class="main-wrap">
+        <div class="header">Добавить абитуриента</div>
+        <div class="tabs">
+            <a class="tab" href="rating.html">Рейтинг</a>
+            <a class="tab active" href="add_enrollee.html">Добавить абитуриента</a>
+            <a class="tab" href="enrollees.html">Список абитуриентов</a>
+        </div>
+        <div class="container">
+            <form class="form-block">
+                <div class="form-label">ФИО</div>
+                <input class="form-input" type="text" style="width:100%; margin-bottom:24px;" placeholder="">
+                <div class="form-label">Какие предметы сдавал</div>
+                <div class="form-row">
+                    <select class="form-select"><option>Русский язык</option></select>
+                    <select class="form-select"><option>Математика проф.</option></select>
+                    <select class="form-select"><option>Обществознание</option></select>
+                    <button class="plus-btn" type="button">+</button>
+                </div>
+                <div class="form-label">Баллы</div>
+                <div class="form-row">
+                    <span class="form-input-short" style="background:#f5f5f5; border-radius:7px; border:1.5px solid #c3d3e7; display:inline-block; text-align:center; margin-right:12px; line-height:32px; height:32px; width:140px; min-width:120px; max-width:180px;">Русский язык</span>
+                    <span class="form-input-short" style="background:#f5f5f5; border-radius:7px; border:1.5px solid #c3d3e7; display:inline-block; text-align:center; margin-right:18px; line-height:32px; height:32px; width:80px; min-width:60px; max-width:100px;">72</span>
+                    <span class="form-input-short" style="background:#f5f5f5; border-radius:7px; border:1.5px solid #c3d3e7; display:inline-block; text-align:center; margin-right:12px; line-height:32px; height:32px; width:140px; min-width:120px; max-width:180px;">Математика проф.</span>
+                    <span class="form-input-short" style="background:#f5f5f5; border-radius:7px; border:1.5px solid #c3d3e7; display:inline-block; text-align:center; margin-right:18px; line-height:32px; height:32px; width:80px; min-width:60px; max-width:100px;">80</span>
+                    <span class="form-input-short" style="background:#f5f5f5; border-radius:7px; border:1.5px solid #c3d3e7; display:inline-block; text-align:center; margin-right:12px; line-height:32px; height:32px; width:140px; min-width:120px; max-width:180px;">Обществознание</span>
+                    <span class="form-input-short" style="background:#f5f5f5; border-radius:7px; border:1.5px solid #c3d3e7; display:inline-block; text-align:center; margin-right:0; line-height:32px; height:32px; width:80px; min-width:60px; max-width:100px;">72</span>
+                </div>
+                <div class="form-label">Куда поступает (чем левее, тем выше приоритет)</div>
+                <div class="form-row priorities">
+                    <select class="form-select"><option>Экономика</option></select>
+                    <select class="form-select"><option>Менеджмент</option></select>
+                    <select class="form-select"><option>Торговое дело</option></select>
+                    <select class="form-select"><option>Гостиничное дело</option></select>
+                    <select class="form-select"><option>Экономическая безопасность</option></select>
+                </div>
+                <div class="form-label">Достижения</div>
+                <div class="form-row achievements">
+                    <select class="form-select"><option>ГТО Золото</option></select>
+                    <select class="form-select"><option>Золотая медаль</option></select>
+                    <button class="plus-btn" type="button">+</button>
+                </div>
+                <div class="form-row checkbox-row">
+                    <input type="checkbox" checked>
+                    <label>Подал оригиналы документов</label>
+                </div>
+                <div class="form-label">Куда подал</div>
+                <select class="form-select" style="width:300px;"><option>Экономика</option></select>
+                <div class="form-row submit-row">
+                    <button class="btn save" type="button">Сохранить</button>
+                    <button class="btn delete" type="button">Удалить</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html> 

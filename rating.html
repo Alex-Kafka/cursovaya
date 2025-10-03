@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Рейтинг</title>
+    <link rel="stylesheet" href="rating.css">
+</head>
+<body>
+    <div class="main-wrap">
+        <div class="header">Рейтинг</div>
+        <div class="tabs">
+            <a class="tab active" href="rating.html">Рейтинг</a>
+            <a class="tab" href="add_enrollee.html">Добавить абитуриента</a>
+            <a class="tab" href="enrollees.html">Список абитуриентов</a>
+        </div>
+        <div class="container">
+            <form class="filters">
+                <div class="filters-row">
+                    <div class="checkboxes">
+                        <div class="checkbox-group">
+                            <label>Подал оригиналы документов</label>
+                            <input type="checkbox" checked>
+                        </div>
+                        <div class="checkbox-group">
+                            <label>Приоритет</label>
+                            <div class="checkbox-row">
+                                <input type="checkbox" checked><span style="margin-right:12px;">I</span>
+                                <input type="checkbox" checked><span style="margin-right:12px;">II</span>
+                                <input type="checkbox" checked><span>III</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="filter-block">
+                        <label>Программа</label>
+                        <select>
+                            <option>Экономика</option>
+                            <option>Менеджмент</option>
+                            <option>Инженерное дело</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="btns">
+                    <button class="btn find" type="button">Найти</button>
+                    <button class="btn clear" type="button">Очистить</button>
+                </div>
+            </form>
+            <div class="rating-section">
+                <div class="rating-title">Бюджетные места (экономика)</div>
+                <div class="rating-info">Количество поступающих - 100/170</div>
+                <table>
+                    <tr>
+                        <th>Место</th>
+                        <th>Ф.И.О.</th>
+                        <th>ПРОГРАММА</th>
+                        <th>Подан ли оригинал</th>
+                        <th>ПРИОРИТЕТ ЭТОГО НАПРАВЛЕНИЯ</th>
+                        <th>СУММА БАЛЛОВ</th>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>1</td>
+                        <td>Афанасьева Елена Павловна</td>
+                        <td>Экономика</td>
+                        <td>Да</td>
+                        <td>1 приоритет</td>
+                        <td>235 баллов</td>
+                    </tr>
+                    <tr class="expand-row">
+                        <td colspan="6">
+                            <div class="expand-content">
+                                <span class="extra">Русский - 72<br>Проф. Математика - 80<br>Обществознание - 72</span>
+                                <span class="extra ach">ГТО (+2)<br>Золотая медаль (+10)</span>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>2</td>
+                        <td>Иванов Иван Иванович</td>
+                        <td>Экономика</td>
+                        <td>Да</td>
+                        <td>2 приоритет</td>
+                        <td>215 баллов</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>3</td>
+                        <td>Смирнова Анна Сергеевна</td>
+                        <td>Экономика</td>
+                        <td>Да</td>
+                        <td>1 приоритет</td>
+                        <td>203 балла</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>4</td>
+                        <td>Петров Петр Петрович</td>
+                        <td>Экономика</td>
+                        <td>Нет</td>
+                        <td>2 приоритет</td>
+                        <td>200 баллов</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>5</td>
+                        <td>Кузнецова Мария Ивановна</td>
+                        <td>Экономика</td>
+                        <td>Да</td>
+                        <td>3 приоритет</td>
+                        <td>198 баллов</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>6</td>
+                        <td>Васильев Дмитрий Андреевич</td>
+                        <td>Экономика</td>
+                        <td>Да</td>
+                        <td>2 приоритет</td>
+                        <td>197 баллов</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>7</td>
+                        <td>Морозова Ольга Николаевна</td>
+                        <td>Экономика</td>
+                        <td>Нет</td>
+                        <td>1 приоритет</td>
+                        <td>196 баллов</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>8</td>
+                        <td>Смирнов Павел Сергеевич</td>
+                        <td>Экономика</td>
+                        <td>Да</td>
+                        <td>3 приоритет</td>
+                        <td>195 баллов</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>9</td>
+                        <td>Егорова Екатерина Павловна</td>
+                        <td>Экономика</td>
+                        <td>Нет</td>
+                        <td>2 приоритет</td>
+                        <td>194 балла</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>10</td>
+                        <td>Григорьев Артём Игоревич</td>
+                        <td>Экономика</td>
+                        <td>Да</td>
+                        <td>1 приоритет</td>
+                        <td>193 балла</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>11</td>
+                        <td>Попова Анастасия Дмитриевна</td>
+                        <td>Экономика</td>
+                        <td>Нет</td>
+                        <td>2 приоритет</td>
+                        <td>192 балла</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>12</td>
+                        <td>Мельников Иван Сергеевич</td>
+                        <td>Экономика</td>
+                        <td>Да</td>
+                        <td>3 приоритет</td>
+                        <td>191 балл</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>13</td>
+                        <td>Фёдорова Мария Алексеевна</td>
+                        <td>Экономика</td>
+                        <td>Нет</td>
+                        <td>1 приоритет</td>
+                        <td>190 баллов</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>14</td>
+                        <td>Денисов Михаил Олегович</td>
+                        <td>Экономика</td>
+                        <td>Да</td>
+                        <td>2 приоритет</td>
+                        <td>189 баллов</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>15</td>
+                        <td>Соловьёва Ирина Владимировна</td>
+                        <td>Экономика</td>
+                        <td>Нет</td>
+                        <td>3 приоритет</td>
+                        <td>188 баллов</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>16</td>
+                        <td>Тихонов Андрей Евгеньевич</td>
+                        <td>Экономика</td>
+                        <td>Да</td>
+                        <td>1 приоритет</td>
+                        <td>187 баллов</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>17</td>
+                        <td>Борисова Ксения Сергеевна</td>
+                        <td>Экономика</td>
+                        <td>Нет</td>
+                        <td>2 приоритет</td>
+                        <td>186 баллов</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>18</td>
+                        <td>Максимов Артём Павлович</td>
+                        <td>Экономика</td>
+                        <td>Да</td>
+                        <td>3 приоритет</td>
+                        <td>185 баллов</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>19</td>
+                        <td>Волкова Елизавета Игоревна</td>
+                        <td>Экономика</td>
+                        <td>Нет</td>
+                        <td>1 приоритет</td>
+                        <td>184 балла</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>20</td>
+                        <td>Жуков Никита Александрович</td>
+                        <td>Экономика</td>
+                        <td>Да</td>
+                        <td>2 приоритет</td>
+                        <td>183 балла</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>21</td>
+                        <td>Киселёва Дарья Михайловна</td>
+                        <td>Экономика</td>
+                        <td>Нет</td>
+                        <td>3 приоритет</td>
+                        <td>182 балла</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>22</td>
+                        <td>Романов Сергей Владимирович</td>
+                        <td>Экономика</td>
+                        <td>Да</td>
+                        <td>1 приоритет</td>
+                        <td>181 балл</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>23</td>
+                        <td>Гаврилова Марина Сергеевна</td>
+                        <td>Экономика</td>
+                        <td>Нет</td>
+                        <td>2 приоритет</td>
+                        <td>180 баллов</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>24</td>
+                        <td>Семенов Артём Дмитриевич</td>
+                        <td>Экономика</td>
+                        <td>Да</td>
+                        <td>3 приоритет</td>
+                        <td>179 баллов</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>25</td>
+                        <td>Зайцева Алина Павловна</td>
+                        <td>Экономика</td>
+                        <td>Нет</td>
+                        <td>1 приоритет</td>
+                        <td>178 баллов</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>26</td>
+                        <td>Калинин Игорь Сергеевич</td>
+                        <td>Экономика</td>
+                        <td>Да</td>
+                        <td>2 приоритет</td>
+                        <td>177 баллов</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>27</td>
+                        <td>Лебедева Ольга Николаевна</td>
+                        <td>Экономика</td>
+                        <td>Нет</td>
+                        <td>3 приоритет</td>
+                        <td>176 баллов</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>28</td>
+                        <td>Мартынов Павел Андреевич</td>
+                        <td>Экономика</td>
+                        <td>Да</td>
+                        <td>1 приоритет</td>
+                        <td>175 баллов</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>29</td>
+                        <td>Николаева Екатерина Сергеевна</td>
+                        <td>Экономика</td>
+                        <td>Нет</td>
+                        <td>2 приоритет</td>
+                        <td>174 балла</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>30</td>
+                        <td>Орлов Артём Павлович</td>
+                        <td>Экономика</td>
+                        <td>Да</td>
+                        <td>3 приоритет</td>
+                        <td>173 балла</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>31</td>
+                        <td>Павлова Мария Игоревна</td>
+                        <td>Экономика</td>
+                        <td>Нет</td>
+                        <td>1 приоритет</td>
+                        <td>172 балла</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>32</td>
+                        <td>Рябов Сергей Владимирович</td>
+                        <td>Экономика</td>
+                        <td>Да</td>
+                        <td>2 приоритет</td>
+                        <td>171 балл</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>33</td>
+                        <td>Савельева Анастасия Павловна</td>
+                        <td>Экономика</td>
+                        <td>Нет</td>
+                        <td>3 приоритет</td>
+                        <td>170 баллов</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>34</td>
+                        <td>Трофимов Артём Сергеевич</td>
+                        <td>Экономика</td>
+                        <td>Да</td>
+                        <td>1 приоритет</td>
+                        <td>169 баллов</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>35</td>
+                        <td>Ульянова Ксения Дмитриевна</td>
+                        <td>Экономика</td>
+                        <td>Нет</td>
+                        <td>2 приоритет</td>
+                        <td>168 баллов</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>36</td>
+                        <td>Фомин Павел Андреевич</td>
+                        <td>Экономика</td>
+                        <td>Да</td>
+                        <td>3 приоритет</td>
+                        <td>167 баллов</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>37</td>
+                        <td>Харитонова Мария Сергеевна</td>
+                        <td>Экономика</td>
+                        <td>Нет</td>
+                        <td>1 приоритет</td>
+                        <td>166 баллов</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>38</td>
+                        <td>Цветков Артём Павлович</td>
+                        <td>Экономика</td>
+                        <td>Да</td>
+                        <td>2 приоритет</td>
+                        <td>165 баллов</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>39</td>
+                        <td>Чистякова Алина Игоревна</td>
+                        <td>Экономика</td>
+                        <td>Нет</td>
+                        <td>3 приоритет</td>
+                        <td>164 балла</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>40</td>
+                        <td>Шестаков Сергей Владимирович</td>
+                        <td>Экономика</td>
+                        <td>Да</td>
+                        <td>1 приоритет</td>
+                        <td>163 балла</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>41</td>
+                        <td>Щербакова Мария Павловна</td>
+                        <td>Экономика</td>
+                        <td>Нет</td>
+                        <td>2 приоритет</td>
+                        <td>162 балла</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>42</td>
+                        <td>Яковлев Артём Сергеевич</td>
+                        <td>Экономика</td>
+                        <td>Да</td>
+                        <td>3 приоритет</td>
+                        <td>161 балл</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>43</td>
+                        <td>Абрамова Анастасия Дмитриевна</td>
+                        <td>Экономика</td>
+                        <td>Нет</td>
+                        <td>1 приоритет</td>
+                        <td>160 баллов</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>44</td>
+                        <td>Беляев Игорь Павлович</td>
+                        <td>Экономика</td>
+                        <td>Да</td>
+                        <td>2 приоритет</td>
+                        <td>159 баллов</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>45</td>
+                        <td>Воронова Ольга Сергеевна</td>
+                        <td>Экономика</td>
+                        <td>Нет</td>
+                        <td>3 приоритет</td>
+                        <td>158 баллов</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>46</td>
+                        <td>Голубев Артём Андреевич</td>
+                        <td>Экономика</td>
+                        <td>Да</td>
+                        <td>1 приоритет</td>
+                        <td>157 баллов</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>47</td>
+                        <td>Дьякова Мария Владимировна</td>
+                        <td>Экономика</td>
+                        <td>Нет</td>
+                        <td>2 приоритет</td>
+                        <td>156 баллов</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>48</td>
+                        <td>Ефимов Павел Сергеевич</td>
+                        <td>Экономика</td>
+                        <td>Да</td>
+                        <td>3 приоритет</td>
+                        <td>155 баллов</td>
+                    </tr>
+                    <tr class="data-row green-row">
+                        <td>49</td>
+                        <td>Журавлёва Анастасия Павловна</td>
+                        <td>Экономика</td>
+                        <td>Нет</td>
+                        <td>1 приоритет</td>
+                        <td>154 балла</td>
+                    </tr>
+                    <tr class="data-row">
+                        <td>50</td>
+                        <td>Сидоров Сидор Сидорович</td>
+                        <td>Экономика</td>
+                        <td>Нет</td>
+                        <td>3 приоритет</td>
+                        <td>120 баллов</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </div>
+</body>
+</html> 

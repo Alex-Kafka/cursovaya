@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Список абитуриентов</title>
+    <link rel="stylesheet" href="enrollees.css">
+</head>
+<body>
+    <div class="main-wrap">
+        <div class="header">Список абитуриентов</div>
+        <div class="tabs">
+            <a class="tab" href="rating.html">Рейтинг</a>
+            <a class="tab" href="add_enrollee.html">Добавить абитуриента</a>
+            <a class="tab active" href="enrollees.html">Список абитуриентов</a>
+        </div>
+        <div class="container">
+            <form class="filters">
+                <div class="filters-row">
+                    <div class="checkboxes">
+                        <div class="checkbox-group">
+                            <label>Подал оригиналы документов</label>
+                            <input type="checkbox" checked>
+                        </div>
+                        <div class="checkbox-group">
+                            <label>Приоритет</label>
+                            <div class="checkbox-row">
+                                <input type="checkbox" checked><span style="margin-right:12px;">I</span>
+                                <input type="checkbox" checked><span style="margin-right:12px;">II</span>
+                                <input type="checkbox" checked><span>III</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="filter-block">
+                        <label>Программа</label>
+                        <select>
+                            <option>Любая</option>
+                            <option>Экономика</option>
+                            <option>Менеджмент</option>
+                            <option>Инженерное дело</option>
+                        </select>
+                    </div>
+                    <div class="filter-block">
+                        <label>Имя абитуриента</label>
+                        <input type="text" value="Афанасьева Елена Павловна">
+                    </div>
+                </div>
+                <div class="btns">
+                    <button class="btn find" type="button">Найти</button>
+                    <button class="btn clear" type="button">Очистить</button>
+                </div>
+            </form>
+            <div class="enrollee-header">Ф.И.О.</div>
+            <div class="enrollee-table">
+                <div class="enrollee-row"><div class="fio">Афанасьева Елена Павловна</div></div>
+                <div class="enrollee-row selected">
+                    <div class="details">
+                        <div class="details-col">Экономика (1),<br>Менеджмент (2),<br>Торговое дело (3) ...</div>
+                        <div class="details-col">Русский (72)<br>Проф. Математика (80)<br>Обществознание (72) ...</div>
+                        <div class="details-col">ГТО<br>Золотая медаль</div>
+                    </div>
+                    <div class="icon">
+                        <svg viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="2"/><rect x="4" y="11" width="16" height="2"/><rect x="4" y="15" width="16" height="2"/></svg>
+                    </div>
+                </div>
+                <div class="enrollee-row"><div class="fio">Иванов Иван Иванович</div></div>
+                <div class="enrollee-row"><div class="fio">Петрова Мария Сергеевна</div></div>
+                <div class="enrollee-row"><div class="fio">Сидоров Алексей Петрович</div></div>
+                <div class="enrollee-row"><div class="fio">Кузнецова Анна Владимировна</div></div>
+                <div class="enrollee-row"><div class="fio">Васильев Дмитрий Андреевич</div></div>
+                <div class="enrollee-row"><div class="fio">Морозова Ольга Николаевна</div></div>
+                <div class="enrollee-row"><div class="fio">Смирнов Павел Сергеевич</div></div>
+                <div class="enrollee-row"><div class="fio">Егорова Екатерина Павловна</div></div>
+                <div class="enrollee-row"><div class="fio">Григорьев Артём Игоревич</div></div>
+                <div class="enrollee-row"><div class="fio">Попова Анастасия Дмитриевна</div></div>
+                <div class="enrollee-row"><div class="fio">Мельников Иван Сергеевич</div></div>
+                <div class="enrollee-row"><div class="fio">Фёдорова Мария Алексеевна</div></div>
+                <div class="enrollee-row"><div class="fio">Денисов Михаил Олегович</div></div>
+                <div class="enrollee-row"><div class="fio">Соловьёва Ирина Владимировна</div></div>
+                <div class="enrollee-row"><div class="fio">Тихонов Андрей Евгеньевич</div></div>
+                <div class="enrollee-row"><div class="fio">Борисова Ксения Сергеевна</div></div>
+                <div class="enrollee-row"><div class="fio">Максимов Артём Павлович</div></div>
+                <div class="enrollee-row"><div class="fio">Волкова Елизавета Игоревна</div></div>
+                <div class="enrollee-row"><div class="fio">Жуков Никита Александрович</div></div>
+                <div class="enrollee-row"><div class="fio">Киселёва Дарья Михайловна</div></div>
+                <div class="enrollee-row"><div class="fio">Романов Сергей Владимирович</div></div>
+            </div>
+        </div>
+    </div>
+</body>
+</html> 

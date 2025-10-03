@@ -1,0 +1,249 @@
+/* Основные переменные цвета и шрифтов */
+:root {
+    --main-bg: #eaf2fa;
+    --white: #fff;
+    --primary: #3498db;
+    --danger: #d64545;
+    --gray: #888;
+    --light-gray: #f3f3f3;
+    --border: #c3d3e7;
+    --shadow: 0 2px 8px #0001;
+    --selected-bg: #4398d6;
+    --selected-text: #fff;
+}
+
+body {
+    background: var(--main-bg);
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+.main-wrap {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-left: 40px;
+}
+
+.header {
+    font-size: 2.4rem;
+    font-weight: bold;
+    margin: 0;
+    padding: 40px 0 0 0;
+    color: #111;
+    background: var(--main-bg);
+    letter-spacing: 0.5px;
+}
+
+.tabs {
+    display: flex;
+    gap: 28px;
+    margin: 16px 0 40px 0;
+    padding-left: 0;
+}
+
+.tab {
+    background: var(--white);
+    border-radius: 22px;
+    padding: 10px 28px;
+    font-size: 1rem;
+    color: #222;
+    text-decoration: none;
+    font-weight: 500;
+    box-shadow: var(--shadow);
+    border: none;
+    outline: none;
+    transition: background 0.2s, color 0.2s;
+    text-align: center;
+    cursor: pointer;
+}
+
+.tab.active {
+    font-weight: bold;
+    color: #111;
+    box-shadow: 0 4px 16px #0002;
+}
+
+.tab:not(.active):hover {
+    background: #f2f7fc;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Фильтры */
+.filters {
+    background: var(--white);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    padding: 28px 32px 24px 32px;
+    margin-bottom: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.filters-row {
+    display: flex;
+    align-items: flex-end;
+    gap: 40px;
+    margin-bottom: 24px;
+}
+
+.filters .filter-block,
+.filters .checkbox-group {
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+}
+
+.filters label {
+    margin-bottom: 8px;
+    color: var(--gray);
+    font-size: 13px;
+}
+
+.filters .checkboxes {
+    display: flex;
+    align-items: flex-end;
+    gap: 28px;
+}
+
+.filters .checkbox-row {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.filters input[type=checkbox] {
+    width: 16px;
+    height: 16px;
+    margin-right: 6px;
+    accent-color: var(--primary);
+}
+
+.filters select,
+.filters input[type=text] {
+    font-size: 14px;
+    padding: 8px 12px;
+    border-radius: 7px;
+    border: 1.5px solid var(--border);
+    background: #f5f5f5;
+    margin-bottom: 12px;
+}
+
+.filters .btns {
+    display: flex;
+    gap: 16px;
+    width: 100%;
+}
+
+.filters .btn {
+    font-size: 15px;
+    padding: 10px 0;
+    border-radius: 7px;
+    border: none;
+    width: 140px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+.filters .btn.find {
+    background: var(--primary);
+    color: var(--white);
+}
+
+.filters .btn.clear {
+    background: var(--danger);
+    color: var(--white);
+}
+
+/* Список абитуриентов */
+.enrollee-header {
+    color: var(--gray);
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.enrollee-table {
+    width: 100%;
+    margin-top: 24px;
+    background: var(--white);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+}
+
+.enrollee-row,
+.enrollee-row.selected {
+    background: var(--light-gray);
+    margin-bottom: 0;
+    border-radius: 0;
+    box-shadow: none;
+    border-bottom: 1px solid #e3e9f1;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    min-height: 48px;
+    padding: 0 0 0 32px;
+    height: 48px;
+    color: #222;
+    transition: background 0.2s, color 0.2s;
+}
+
+.enrollee-row.selected {
+    background: var(--selected-bg);
+    color: var(--selected-text);
+    min-height: 80px;
+    height: 80px;
+}
+
+.enrollee-row:last-child {
+    border-bottom: none;
+}
+
+.enrollee-row .fio,
+.enrollee-row.selected .fio {
+    flex: 1;
+    font-size: 14px;
+    font-weight: 500;
+    color: inherit;
+    padding: 0;
+}
+
+.enrollee-row.selected .details {
+    display: flex;
+    flex: 4;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 0 32px;
+}
+
+.enrollee-row.selected .details-col {
+    flex: 1;
+    font-size: 14px;
+    color: var(--selected-text);
+    text-align: left;
+    line-height: 1.7;
+}
+
+.enrollee-row.selected .details-col:not(:last-child) {
+    margin-right: 32px;
+}
+
+.enrollee-row.selected .icon {
+    flex: 0 0 56px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding-right: 32px;
+}
+
+.enrollee-row.selected .icon svg {
+    width: 36px;
+    height: 36px;
+    fill: var(--selected-text);
+} 
